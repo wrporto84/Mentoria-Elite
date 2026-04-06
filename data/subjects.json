@@ -1,0 +1,1712 @@
+{
+  "common": [
+    {
+      "id": "port",
+      "name": "Português",
+      "icon": "BookOpen",
+      "topics": [
+        { 
+          "title": "Compreensão e Interpretação", 
+          "weight": 80,
+          "mindMap": {
+            "root": "Análise de Textos",
+            "branches": [
+              {
+                "title": "Compreensão (Objetiva)",
+                "color": "blue",
+                "details": ["Informação explícita", "Comandos: 'Segundo o texto', 'O autor afirma'", "Gabarito é cópia ou paráfrase"]
+              },
+              {
+                "title": "Interpretação (Subjetiva)",
+                "color": "green",
+                "details": ["Informação implícita", "Comandos: 'Infere-se', 'Conclui-se', 'Depreende-se'", "Exige dedução lógica"]
+              },
+              {
+                "title": "Erros Clássicos (FGV/Cebraspe)",
+                "color": "red",
+                "details": ["Extrapolação: Viajar além do texto", "Redução: Focar em apenas uma parte", "Contradição: Oposto do texto"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Reescritura de Frases", 
+          "weight": 75,
+          "mindMap": {
+            "root": "Reescritura",
+            "branches": [
+              {
+                "title": "Correção Gramatical",
+                "color": "blue",
+                "details": ["Concordância (Verbal/Nominal)", "Regência e Crase", "Pontuação (Vírgula)"]
+              },
+              {
+                "title": "Manutenção de Sentido",
+                "color": "green",
+                "details": ["Sinônimos exatos", "Voz Ativa <-> Passiva", "Conjunções equivalentes (ex: mas = porém)"]
+              },
+              {
+                "title": "Pegadinhas",
+                "color": "red",
+                "details": ["Troca de 'onde' por 'aonde'", "Deslocamento de adjunto adverbial sem vírgula", "Alteração de tempo verbal"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Crase (A + A)", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Uso da Crase",
+            "branches": [
+              {
+                "title": "Regra Geral",
+                "color": "blue",
+                "details": ["Termo regente exige preposição 'A'", "Termo regido aceita artigo 'A'", "Dica: Substitua por palavra masculina (se virar 'AO', tem crase)"]
+              },
+              {
+                "title": "Casos Proibidos",
+                "color": "red",
+                "details": ["Antes de verbo", "Antes de palavras masculinas", "Entre palavras repetidas (frente a frente)", "Antes de pronomes pessoais"]
+              },
+              {
+                "title": "Casos Facultativos",
+                "color": "green",
+                "details": ["Após a preposição 'Até' (Vou até a/à praia)", "Antes de pronomes possessivos femininos (minha, sua)", "Antes de nomes próprios femininos (sem especificação)"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rlm",
+      "name": "Raciocínio Lógico Matemático",
+      "icon": "Calculator",
+      "topics": [
+        { 
+          "title": "Frações e Porcentagem (Método 50%)", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Frações e %",
+            "branches": [
+              {
+                "title": "Gatilho do Problema",
+                "color": "blue",
+                "details": ["Palavras: 'de', 'do', 'da' = Multiplicação", "Aumento/Desconto sucessivo", "Parte pelo Todo"]
+              },
+              {
+                "title": "Método 50% (MPP)",
+                "color": "green",
+                "details": ["10% = Volta uma vírgula", "1% = Volta duas vírgulas", "5% = Metade de 10%"]
+              },
+              {
+                "title": "Atenção (Cebraspe)",
+                "color": "red",
+                "details": ["Desconto de 20% + 20% NÃO é 40% (é 36%)", "Sempre calcule sobre o novo valor", "Cuidado com 'pontos percentuais'"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Lógica Proposicional", 
+          "weight": 70,
+          "mindMap": {
+            "root": "Tabela Verdade",
+            "branches": [
+              {
+                "title": "Conectivos Principais",
+                "color": "blue",
+                "details": ["E (^): Só é V se tudo for V", "OU (v): Só é F se tudo for F", "Se...Então (->): Só é F na Vera Fischer (V->F)"]
+              },
+              {
+                "title": "Equivalências Clássicas",
+                "color": "green",
+                "details": ["Contrapositiva: Volta negando tudo (~Q -> ~P)", "Neymar: Nega a 1ª OU mantém a 2ª (~P v Q)"]
+              },
+              {
+                "title": "Negações (Leis de Morgan)",
+                "color": "red",
+                "details": ["~(P ^ Q) = ~P v ~Q", "~(P v Q) = ~P ^ ~Q", "~(P -> Q) = P ^ ~Q (Mané)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Análise Combinatória", 
+          "weight": 80,
+          "mindMap": {
+            "root": "Combinatória",
+            "branches": [
+              {
+                "title": "Arranjo vs Combinação",
+                "color": "blue",
+                "details": ["Arranjo: A ordem IMPORTA (Ex: Senhas, Pódios)", "Combinação: A ordem NÃO importa (Ex: Comissões, Equipes)", "Dica: 'A ordem importa? AHA! (Arranjo)'"]
+              },
+              {
+                "title": "Permutação",
+                "color": "green",
+                "details": ["Usa TODOS os elementos (Ex: Anagramas, Filas)", "Simples: P = n!", "Com repetição: Divide pelo fatorial das letras repetidas"]
+              },
+              {
+                "title": "Gatilhos de Prova",
+                "color": "red",
+                "details": ["Conectivo 'E' = Multiplica (Princípio Multiplicativo)", "Conectivo 'OU' = Soma (Princípio Aditivo)", "Cuidado com restrições (ex: 'vogais juntas') - trate como 1 bloco"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "const",
+      "name": "Direito Constitucional",
+      "icon": "Scale",
+      "topics": [
+        { 
+          "title": "Controle de Constitucionalidade", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Controle de Const.",
+            "branches": [
+              {
+                "title": "Controle Difuso",
+                "color": "blue",
+                "details": ["Qualquer juiz ou tribunal", "Via de exceção/defesa", "Efeito Inter Partes: Atinge apenas as partes do processo", "Exceção: Suspensão pelo Senado (Art. 52, X) dá efeito Erga Omnes"]
+              },
+              {
+                "title": "Controle Concentrado",
+                "color": "green",
+                "details": ["Apenas STF (CF) ou TJ (CE)", "Ações: ADI, ADC, ADO, ADPF", "Efeito Erga Omnes: Vale para todos", "Efeito Vinculante: Obriga Judiciário e Administração Pública"]
+              },
+              {
+                "title": "Cláusula de Reserva de Plenário",
+                "color": "red",
+                "details": ["Art. 97 CF: Declaração de inconstitucionalidade exige Maioria Absoluta do Plenário", "Súmula Vinculante 10: Viola a reserva de plenário o órgão fracionário que afasta a lei, mesmo sem declarar expressamente a inconstitucionalidade", "Não se aplica a turmas/câmaras"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Direitos e Garantias Fundamentais", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Art. 5º CF",
+            "branches": [
+              {
+                "title": "Características",
+                "color": "blue",
+                "details": ["Historicidade", "Inalienabilidade", "Imprescritibilidade", "Relatividade (Não há direito absoluto)"]
+              },
+              {
+                "title": "Remédios Constitucionais",
+                "color": "green",
+                "details": ["Habeas Corpus: Liberdade de locomoção (Gratuito)", "Mandado de Segurança: Direito líquido e certo", "Habeas Data: Informação pessoal (Gratuito)"]
+              },
+              {
+                "title": "Pegadinhas FGV",
+                "color": "red",
+                "details": ["Estrangeiros em trânsito TÊM direitos", "Pessoa jurídica TÊM direitos (honra objetiva)", "Direito de greve de militares é VEDADO"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Organização do Estado", 
+          "weight": 80,
+          "mindMap": {
+            "root": "Org. do Estado",
+            "branches": [
+              {
+                "title": "União",
+                "color": "blue",
+                "details": ["Soberania no plano internacional", "Competência Privativa: Legislar sobre CAPACETE PM (Civil, Agrário, Penal, etc)", "Pode delegar questões específicas aos Estados via Lei Complementar"]
+              },
+              {
+                "title": "Estados e DF",
+                "color": "green",
+                "details": ["Estados: Competência Residual/Remanescente", "DF: Competência Cumulativa (Estado + Município)", "DF não pode ser dividido em Municípios"]
+              },
+              {
+                "title": "Municípios",
+                "color": "red",
+                "details": ["Interesse Local", "Não possuem Poder Judiciário próprio", "Não possuem representação no Senado Federal"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Art. 144 e PEC da Segurança (Aposta)", 
+          "weight": 99,
+          "mindMap": {
+            "root": "PEC da Segurança",
+            "branches": [
+              {
+                "title": "Nova Atuação da PRF",
+                "color": "blue",
+                "details": ["Expansão para ferrovias e hidrovias federais", "Status de Polícia Ostensiva Federal", "Foco em crimes ambientais e transfronteiriços"]
+              },
+              {
+                "title": "Constitucionalização do SUSP",
+                "color": "green",
+                "details": ["Integração obrigatória de dados (União, Estados, Municípios)", "Fundo Nacional de Segurança Pública e Sistema Penitenciário", "Diretrizes gerais fixadas pela União"]
+              },
+              {
+                "title": "Pegadinhas (Cebraspe/FGV)",
+                "color": "red",
+                "details": ["PRF NÃO se torna polícia judiciária (investigativa)", "Guardas Municipais NÃO viram Polícia Militar", "Autonomia dos Estados é mantida, mas com diretrizes federais"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "adm",
+      "name": "Direito Administrativo",
+      "icon": "Landmark",
+      "topics": [
+        { 
+          "title": "Atos Administrativos", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Atos Admin.",
+            "branches": [
+              {
+                "title": "Requisitos (COM FI FOR M OB)",
+                "color": "blue",
+                "details": ["Competência (Pode delegar/avocar)", "Finalidade (Interesse público)", "Forma (Regra escrita)", "Motivo (Fato + Direito)", "Objeto (Conteúdo)"]
+              },
+              {
+                "title": "Atributos (PATI)",
+                "color": "green",
+                "details": ["Presunção de Legitimidade", "Autoexecutoriedade", "Tipicidade", "Imperatividade"]
+              },
+              {
+                "title": "Extinção",
+                "color": "red",
+                "details": ["Anulação: Ato Ilegal (Efeito Ex Tunc)", "Revogação: Ato Legal, mas Inconveniente (Efeito Ex Nunc)", "Cassação: Descumprimento de requisito pelo beneficiário"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Licitações (Lei 14.133)", 
+          "weight": 80,
+          "mindMap": {
+            "root": "Nova Lei de Licitações",
+            "branches": [
+              {
+                "title": "Modalidades",
+                "color": "blue",
+                "details": ["Pregão (Bens comuns)", "Concorrência (Bens especiais/Obras)", "Concurso (Técnico/Artístico)", "Leilão (Alienação)", "Diálogo Competitivo (Inovação)"]
+              },
+              {
+                "title": "Fases (Invertidas)",
+                "color": "green",
+                "details": ["1. Preparatória", "2. Divulgação", "3. Propostas/Lances", "4. Julgamento", "5. Habilitação", "6. Recurso", "7. Homologação"]
+              },
+              {
+                "title": "Contratação Direta",
+                "color": "red",
+                "details": ["Dispensa: Rol taxativo (Ex: Baixo valor, Emergência)", "Inexigibilidade: Inviabilidade de competição (Ex: Artista consagrado, Fornecedor exclusivo)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Poderes Administrativos", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Poderes Admin.",
+            "branches": [
+              {
+                "title": "Poder de Polícia",
+                "color": "blue",
+                "details": ["Restringe direitos individuais em prol do coletivo", "Atributos: DAC (Discricionariedade, Autoexecutoriedade, Coercibilidade)", "Pode ser delegado a particulares? Apenas atos materiais/consentimento/fiscalização (STF)"]
+              },
+              {
+                "title": "Poder Disciplinar",
+                "color": "green",
+                "details": ["Pune infrações de servidores", "Pune particulares com vínculo específico (ex: contratados)", "Não se confunde com Poder de Polícia (que atinge todos)"]
+              },
+              {
+                "title": "Poder Hierárquico",
+                "color": "red",
+                "details": ["Ordenar, coordenar, corrigir, delegar", "Não existe hierarquia entre Administração Direta e Indireta (apenas vinculação/tutela)", "Não existe hierarquia entre os Poderes da República"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "trib",
+      "name": "Direito Tributário",
+      "icon": "FileText",
+      "topics": [
+        { 
+          "title": "Impostos em Espécie", 
+          "weight": 80,
+          "mindMap": {
+            "root": "Impostos",
+            "branches": [
+              {
+                "title": "Federais",
+                "color": "blue",
+                "details": ["II, IE, IPI, IOF (Exceções à legalidade/anterioridade)", "IR, ITR, IGF"]
+              },
+              {
+                "title": "Estaduais",
+                "color": "green",
+                "details": ["ICMS (Mercadorias, Transporte Inter/Interestadual, Comunicação)", "IPVA (Veículos automotores)", "ITCMD (Doação/Causa mortis)"]
+              },
+              {
+                "title": "Municipais",
+                "color": "red",
+                "details": ["IPTU (Propriedade urbana)", "ISS (Serviços não sujeitos ao ICMS)", "ITBI (Transmissão inter vivos onerosa)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Obrigação Tributária", 
+          "weight": 75,
+          "mindMap": {
+            "root": "Obrigação Tributária",
+            "branches": [
+              {
+                "title": "Principal",
+                "color": "blue",
+                "details": ["Natureza patrimonial (Pagar)", "Surge com o Fato Gerador", "Extingue-se com o pagamento"]
+              },
+              {
+                "title": "Acessória",
+                "color": "green",
+                "details": ["Deveres instrumentais (Fazer/Não Fazer)", "Ex: Emitir nota fiscal, declarar IR", "Independe da principal"]
+              },
+              {
+                "title": "Pegadinha RFB",
+                "color": "red",
+                "details": ["Obrigação acessória descumprida converte-se em principal (Multa)", "Isenção não dispensa obrigação acessória"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Limitações ao Poder de Tributar", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Limitações",
+            "branches": [
+              {
+                "title": "Princípios",
+                "color": "blue",
+                "details": ["Legalidade: Exige lei para criar/majorar", "Anterioridade Anual: Só cobra no ano seguinte", "Anterioridade Nonagesimal: Só cobra após 90 dias"]
+              },
+              {
+                "title": "Imunidades",
+                "color": "green",
+                "details": ["Recíproca (Entes federativos não cobram impostos entre si)", "Templos de qualquer culto", "Partidos, Sindicatos, Instituições de Educação/Assistência sem fins lucrativos", "Livros, jornais e papel (Imunidade Objetiva)"]
+              },
+              {
+                "title": "Exceções Clássicas",
+                "color": "red",
+                "details": ["II, IE, IOF: Não respeitam NENHUMA anterioridade", "IPI: Respeita apenas a Nonagesimal", "IR: Respeita apenas a Anual", "IPVA/IPTU (Base de Cálculo): Respeita apenas a Anual"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Atualizações e Reforma Tributária", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Reforma Tributária",
+            "branches": [
+              {
+                "title": "Novos Tributos",
+                "color": "blue",
+                "details": ["IBS (Imposto sobre Bens e Serviços - Estados/Municípios)", "CBS (Contribuição sobre Bens e Serviços - União)", "IS (Imposto Seletivo)"]
+              },
+              {
+                "title": "Transição",
+                "color": "green",
+                "details": ["Período de transição dos tributos antigos (ICMS, ISS, PIS, COFINS, IPI)", "Regras de compensação", "Fundo de Desenvolvimento Regional"]
+              },
+              {
+                "title": "Impactos",
+                "color": "red",
+                "details": ["Princípio do Destino", "Não cumulatividade plena", "Cashback tributário"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "info",
+      "name": "Informática",
+      "icon": "Zap",
+      "topics": [
+        { 
+          "title": "Segurança da Informação", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Segurança",
+            "branches": [
+              {
+                "title": "Princípios (DICA)",
+                "color": "blue",
+                "details": ["Disponibilidade", "Integridade", "Confidencialidade", "Autenticidade"]
+              },
+              {
+                "title": "Malwares",
+                "color": "green",
+                "details": ["Ransomware (Sequestro/Criptografia)", "Worm (Autorreplicação)", "Trojan (Cavalo de Tróia/Presente)"]
+              },
+              {
+                "title": "Ataques",
+                "color": "red",
+                "details": ["Phishing (Engenharia Social)", "DDoS (Negação de Serviço)", "Spoofing (Falsificação)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Redes e Internet", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Redes",
+            "branches": [
+              {
+                "title": "Protocolos",
+                "color": "blue",
+                "details": ["HTTP/HTTPS (Web)", "SMTP (Envio de E-mail)", "POP3/IMAP (Recebimento)"]
+              },
+              {
+                "title": "Topologias",
+                "color": "green",
+                "details": ["Estrela (Switch central)", "Anel (Token Ring)", "Malha (Mesh - Alta redundância)"]
+              },
+              {
+                "title": "Intranet vs Extranet",
+                "color": "red",
+                "details": ["Intranet: Rede corporativa interna", "Extranet: Acesso externo autorizado (Fornecedores)", "Ambas usam protocolos TCP/IP"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Crimes Cibernéticos e Dados", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Crimes Cibernéticos",
+            "branches": [
+              {
+                "title": "Tipificações",
+                "color": "blue",
+                "details": ["Invasão de dispositivo (Lei Carolina Dieckmann)", "Fraudes eletrônicas", "Interceptação telemática"]
+              },
+              {
+                "title": "Análise de Inteligência",
+                "color": "green",
+                "details": ["OSINT (Fontes Abertas)", "Rastreamento de IPs e metadados", "Deep e Dark Web"]
+              },
+              {
+                "title": "Legislação",
+                "color": "red",
+                "details": ["Marco Civil da Internet", "LGPD na Segurança Pública", "Preservação de evidências digitais"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "penal",
+      "name": "Direito Penal",
+      "icon": "Scale",
+      "topics": [
+        { 
+          "title": "Teoria do Crime", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Teoria do Crime",
+            "branches": [
+              {
+                "title": "Fato Típico",
+                "color": "blue",
+                "details": ["Conduta (Ação/Omissão)", "Resultado (Material/Formal)", "Nexo Causal", "Tipicidade (Formal e Conglobante)"]
+              },
+              {
+                "title": "Ilicitude (Antijuridicidade)",
+                "color": "green",
+                "details": ["Estado de Necessidade", "Legítima Defesa", "Estrito Cumprimento de Dever Legal", "Exercício Regular de Direito"]
+              },
+              {
+                "title": "Culpabilidade",
+                "color": "red",
+                "details": ["Imputabilidade (Maioridade, Sanidade)", "Potencial Consciência da Ilicitude", "Exigibilidade de Conduta Diversa"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Crimes Contra a Adm. Pública", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Crimes Adm. Pública",
+            "branches": [
+              {
+                "title": "Praticados por Funcionário",
+                "color": "blue",
+                "details": ["Peculato (Apropriação, Desvio, Furto, Culposo)", "Corrupção Passiva (Solicitar/Receber/Aceitar promessa)", "Concussão (Exigir vantagem indevida)"]
+              },
+              {
+                "title": "Praticados por Particular",
+                "color": "green",
+                "details": ["Corrupção Ativa (Oferecer/Prometer vantagem)", "Resistência (Violência/Ameaça)", "Desacato (Ofender funcionário no exercício)"]
+              },
+              {
+                "title": "Pegadinhas",
+                "color": "red",
+                "details": ["Prevaricação (Sentimento pessoal) vs Corrupção Passiva Privilegiada (Pedido de outrem)", "Peculato Culposo: Reparação do dano antes da sentença extingue a punibilidade"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Jurisprudência Atualizada (STF/STJ)", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Jurisprudência Penal",
+            "branches": [
+              {
+                "title": "Crimes de Trânsito",
+                "color": "blue",
+                "details": ["Embriaguez ao volante (Provas)", "Homicídio no trânsito (Dolo eventual vs Culpa consciente)", "Fuga do local do acidente"]
+              },
+              {
+                "title": "Crimes Patrimoniais",
+                "color": "green",
+                "details": ["Roubo com simulacro", "Furto qualificado", "Receptação (Inversão do ônus da prova)"]
+              },
+              {
+                "title": "Súmulas Recentes",
+                "color": "red",
+                "details": ["Princípio da Insignificância", "Consumação de roubo/furto", "Dosimetria da pena"]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "prf": [
+    {
+      "id": "transito",
+      "name": "Legislação de Trânsito",
+      "icon": "Car",
+      "topics": [
+        { 
+          "title": "CTB - Infrações e Penalidades", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Infrações (CTB)",
+            "branches": [
+              {
+                "title": "Gravidade e Pontos",
+                "color": "blue",
+                "details": ["Leve: 3 pontos", "Média: 4 pontos", "Grave: 5 pontos", "Gravíssima: 7 pontos"]
+              },
+              {
+                "title": "Suspensão da CNH",
+                "color": "green",
+                "details": ["20 pts (2+ infrações gravíssimas)", "30 pts (1 infração gravíssima)", "40 pts (Nenhuma gravíssima ou EAR)"]
+              },
+              {
+                "title": "Penalidade vs Medida Adm.",
+                "color": "red",
+                "details": ["Penalidade: Multa, Suspensão, Cassação (Punição)", "Medida Adm.: Retenção, Remoção, Recolhimento (Começa com R ou T)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Resoluções do Contran", 
+          "weight": 80,
+          "mindMap": {
+            "root": "Resoluções Contran",
+            "branches": [
+              {
+                "title": "Equipamentos Obrigatórios",
+                "color": "blue",
+                "details": ["Cinto de segurança", "Estepe, macaco, chave de roda", "Triângulo de sinalização"]
+              },
+              {
+                "title": "Películas (Insulfilm)",
+                "color": "green",
+                "details": ["Para-brisa: 70% de transmitância", "Vidros laterais dianteiros: 70%", "Vidros traseiros: 28%"]
+              },
+              {
+                "title": "Cadeirinhas (Lei Henry Borel)",
+                "color": "red",
+                "details": ["Até 1 ano: Bebê conforto", "1 a 4 anos: Cadeirinha", "4 a 7,5 anos: Assento de elevação", "Até 10 anos (< 1,45m): Banco traseiro"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Sistema Nacional de Trânsito (SNT)", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Órgãos do SNT",
+            "branches": [
+              {
+                "title": "Normativos e Consultivos",
+                "color": "blue",
+                "details": ["CONTRAN: Órgão máximo normativo (União)", "CETRAN: Conselho Estadual", "CONTRANDIFE: Conselho do DF"]
+              },
+              {
+                "title": "Executivos",
+                "color": "green",
+                "details": ["SENATRAN: Máximo executivo (União)", "DNIT: Executivo Rodoviário (União)", "DETRAN: Executivo (Estado)", "DER: Executivo Rodoviário (Estado)"]
+              },
+              {
+                "title": "Atenção (Pegadinhas)",
+                "color": "red",
+                "details": ["PRF: Órgão Executivo Rodoviário da União (Policiamento ostensivo)", "JARI: Julga recursos em 1ª instância (Presente em cada órgão executivo)"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "name": "Geopolítica",
+      "icon": "Globe",
+      "topics": [
+        { 
+          "title": "Rede de Transportes no Brasil", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Transportes BR",
+            "branches": [
+              {
+                "title": "Rodoviário",
+                "color": "blue",
+                "details": ["Matriz principal (>60%)", "Alto custo de manutenção e frete", "Flexibilidade porta a porta"]
+              },
+              {
+                "title": "Ferroviário",
+                "color": "green",
+                "details": ["Foco em commodities (minério, grãos)", "Baixo custo para longas distâncias", "Malha concentrada no Sudeste/Sul"]
+              },
+              {
+                "title": "Desafios (Cebraspe)",
+                "color": "red",
+                "details": ["Dependência excessiva de rodovias", "Falta de intermodalidade", "Gargalos logísticos nos portos"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Fronteiras Brasileiras", 
+          "weight": 80,
+          "mindMap": {
+            "root": "Fronteiras",
+            "branches": [
+              {
+                "title": "Faixa de Fronteira",
+                "color": "blue",
+                "details": ["150 km de largura", "Área de segurança nacional", "Restrições para estrangeiros e empresas"]
+              },
+              {
+                "title": "Arco Norte/Sul",
+                "color": "green",
+                "details": ["Norte: Tráfico de drogas, desmatamento, garimpo", "Sul: Contrabando, descaminho, armas"]
+              },
+              {
+                "title": "Atuação da PRF",
+                "color": "red",
+                "details": ["Policiamento ostensivo das rodovias federais", "Combate a crimes transfronteiriços", "Operações conjuntas (PF, FFAA)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Matriz Energética Brasileira", 
+          "weight": 80,
+          "mindMap": {
+            "root": "Energia no BR",
+            "branches": [
+              {
+                "title": "Renováveis",
+                "color": "blue",
+                "details": ["Hidrelétrica: Principal fonte elétrica (vulnerável a secas)", "Biomassa: Cana-de-açúcar, etanol", "Eólica: Forte expansão no Nordeste"]
+              },
+              {
+                "title": "Não Renováveis",
+                "color": "green",
+                "details": ["Petróleo: Principal fonte da matriz energética total (transportes)", "Gás Natural: Termelétricas (acionadas na crise hídrica)", "Carvão Mineral: Pouco expressivo, concentrado no Sul"]
+              },
+              {
+                "title": "Pegadinha Cebraspe",
+                "color": "red",
+                "details": ["Matriz Elétrica: Altamente renovável (>80%)", "Matriz Energética: Menos renovável (~48%), devido ao uso massivo de petróleo nos transportes"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fisica",
+      "name": "Física",
+      "icon": "Zap",
+      "topics": [
+        { 
+          "title": "Cinemática", 
+          "weight": 75,
+          "mindMap": {
+            "root": "Cinemática",
+            "branches": [
+              {
+                "title": "MRU (Velocidade Constante)",
+                "color": "blue",
+                "details": ["Aceleração = 0", "S = So + V.t (Sorvete)", "Gráfico S x t é uma reta inclinada"]
+              },
+              {
+                "title": "MRUV (Aceleração Constante)",
+                "color": "green",
+                "details": ["V = Vo + a.t (Vovô ateu)", "S = So + Vo.t + a.t²/2 (Sorvetão)", "Torricelli: V² = Vo² + 2.a.ΔS (Sem tempo)"]
+              },
+              {
+                "title": "Pegadinhas de Trânsito",
+                "color": "red",
+                "details": ["Distância de Reação (MRU) + Distância de Frenagem (MRUV) = Distância de Parada", "Atenção às unidades (km/h para m/s: ÷ 3,6)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Dinâmica", 
+          "weight": 70,
+          "mindMap": {
+            "root": "Leis de Newton",
+            "branches": [
+              {
+                "title": "1ª Lei (Inércia)",
+                "color": "blue",
+                "details": ["Tendência de manter repouso ou MRU", "Importância do cinto de segurança"]
+              },
+              {
+                "title": "2ª Lei (Princípio Fundamental)",
+                "color": "green",
+                "details": ["F_resultante = m . a", "Força de Atrito: F_at = μ . N", "Frenagem depende do atrito pneu/asfalto"]
+              },
+              {
+                "title": "3ª Lei (Ação e Reação)",
+                "color": "red",
+                "details": ["Forças em corpos diferentes", "Não se anulam", "Mesma direção, sentidos opostos"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Trabalho e Energia", 
+          "weight": 80,
+          "mindMap": {
+            "root": "Energia",
+            "branches": [
+              {
+                "title": "Energia Cinética",
+                "color": "blue",
+                "details": ["Relacionada ao movimento", "Fórmula: Ec = (m . v²) / 2", "Atenção: Dobrar a velocidade QUADRIPLICA a energia (e a distância de frenagem)"]
+              },
+              {
+                "title": "Energia Potencial",
+                "color": "green",
+                "details": ["Gravitacional: Epg = m . g . h (Depende da altura)", "Elástica: Epe = (k . x²) / 2 (Molas, deformação)"]
+              },
+              {
+                "title": "Conservação",
+                "color": "red",
+                "details": ["Sistema Conservativo: Energia Mecânica Inicial = Energia Mecânica Final", "Forças Dissipativas: Atrito transforma energia mecânica em calor (Trabalho resistente)"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "dh",
+      "name": "Direitos Humanos",
+      "icon": "Scale",
+      "topics": [
+        { 
+          "title": "Teoria Geral e Gerações", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Gerações de DH",
+            "branches": [
+              {
+                "title": "1ª Geração (Liberdade)",
+                "color": "blue",
+                "details": ["Direitos Civis e Políticos", "Estado Absenteísta (Não fazer)", "Ex: Vida, Propriedade, Voto"]
+              },
+              {
+                "title": "2ª Geração (Igualdade)",
+                "color": "green",
+                "details": ["Direitos Sociais, Econômicos e Culturais", "Estado Prestacionista (Fazer)", "Ex: Saúde, Educação, Trabalho"]
+              },
+              {
+                "title": "3ª Geração (Fraternidade)",
+                "color": "red",
+                "details": ["Direitos Difusos e Coletivos", "Ex: Meio Ambiente, Paz, Consumidor"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Pacto de San José da Costa Rica", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Pacto de San José",
+            "branches": [
+              {
+                "title": "Direito à Vida",
+                "color": "blue",
+                "details": ["Desde a concepção (regra)", "Abolição da pena de morte (não pode restabelecer)", "Exceção: Guerra declarada"]
+              },
+              {
+                "title": "Prisão Civil",
+                "color": "green",
+                "details": ["Apenas para devedor de alimentos", "STF: Súmula Vinculante 25 (Ilegal prisão de depositário infiel)"]
+              },
+              {
+                "title": "Duplo Grau de Jurisdição",
+                "color": "red",
+                "details": ["Direito de recorrer a juiz ou tribunal superior", "Garantia fundamental do acusado"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Minorias e Atuação Policial", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Atuação Policial",
+            "branches": [
+              {
+                "title": "Grupos Vulneráveis",
+                "color": "blue",
+                "details": ["Pessoas com deficiência (Estatuto da PcD)", "Minorias étnicas e sociais", "Combate ao racismo institucional"]
+              },
+              {
+                "title": "Uso da Força",
+                "color": "green",
+                "details": ["Princípios: Legalidade, Necessidade, Proporcionalidade", "Uso progressivo da força", "Súmula Vinculante 11 (Uso de algemas)"]
+              },
+              {
+                "title": "Abordagem Policial",
+                "color": "red",
+                "details": ["Respeito à dignidade humana", "Prevenção ao perfilamento racial", "Garantias constitucionais do abordado"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "legesp",
+      "name": "Legislação Especial",
+      "icon": "FileText",
+      "topics": [
+        { 
+          "title": "Lei de Drogas (11.343)", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Lei de Drogas",
+            "branches": [
+              {
+                "title": "Usuário (Art. 28)",
+                "color": "blue",
+                "details": ["Não tem pena de prisão", "Penas: Advertência, Prestação de Serviços, Medida Educativa", "Prescreve em 2 anos"]
+              },
+              {
+                "title": "Tráfico (Art. 33)",
+                "color": "green",
+                "details": ["Crime equiparado a hediondo", "Ação múltipla (18 verbos)", "Tráfico privilegiado não é hediondo (STF)"]
+              },
+              {
+                "title": "Associação (Art. 35)",
+                "color": "red",
+                "details": ["2 ou mais pessoas", "Estabilidade e permanência", "Não é crime hediondo"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Estatuto do Desarmamento", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Estatuto Desarm.",
+            "branches": [
+              {
+                "title": "Posse vs Porte",
+                "color": "blue",
+                "details": ["Posse: Interior da residência ou local de trabalho (titular)", "Porte: Circulação externa", "Crimes distintos (Arts. 12 e 14)"]
+              },
+              {
+                "title": "Omissão de Cautela",
+                "color": "green",
+                "details": ["Deixar de observar cautela necessária", "Menor de 18 anos ou deficiente mental se apodera", "Crime culposo"]
+              },
+              {
+                "title": "Comércio e Tráfico",
+                "color": "red",
+                "details": ["Comércio Ilegal (Art. 17)", "Tráfico Internacional (Art. 18)", "Ambos são crimes hedionos (Pacote Anticrime)"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "processopenal",
+      "name": "Direito Processual Penal",
+      "icon": "FileText",
+      "topics": [
+        { 
+          "title": "Inquérito Policial (IP)", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Inquérito Policial",
+            "branches": [
+              {
+                "title": "Características",
+                "color": "blue",
+                "details": ["Inquisitivo (Sem contraditório amplo)", "Escrito, Sigiloso, Oficial, Oficioso", "Dispensável (Se o MP já tiver provas)"]
+              },
+              {
+                "title": "Prazos de Conclusão",
+                "color": "green",
+                "details": ["Justiça Estadual: 10 dias (Preso) / 30 dias (Solto)", "Justiça Federal: 15 dias (Preso) / 30 dias (Solto)", "Lei de Drogas: 30 dias (Preso) / 90 dias (Solto)"]
+              },
+              {
+                "title": "Arquivamento",
+                "color": "red",
+                "details": ["Autoridade policial NÃO pode mandar arquivar", "Promotor (MP) requer, Juiz homologa (Regra atual)", "Pacote Anticrime alterou a regra, mas está suspensa pelo STF em partes"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Prisão em Flagrante", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Prisão em Flagrante",
+            "branches": [
+              {
+                "title": "Espécies (Art. 302)",
+                "color": "blue",
+                "details": ["Próprio/Real: Está cometendo ou acaba de cometer", "Impróprio/Quase: Perseguido logo após", "Presumido/Ficto: Encontrado logo depois com instrumentos"]
+              },
+              {
+                "title": "Sujeitos",
+                "color": "green",
+                "details": ["Facultativo: Qualquer do povo (PODE prender)", "Obrigatório: Autoridades policiais e agentes (DEVEM prender)"]
+              },
+              {
+                "title": "Audiência de Custódia",
+                "color": "red",
+                "details": ["Prazo: 24 horas após a prisão", "Juiz decide: Relaxar (ilegal), Converter em Preventiva ou Conceder Liberdade Provisória"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Jurisprudência Atualizada (STF/STJ)", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Jurisprudência CPP",
+            "branches": [
+              {
+                "title": "Busca e Apreensão",
+                "color": "blue",
+                "details": ["Busca veicular (Fundada suspeita)", "Acesso a celular apreendido (Necessidade de ordem judicial)", "Ingresso em domicílio"]
+              },
+              {
+                "title": "Provas",
+                "color": "green",
+                "details": ["Cadeia de custódia", "Reconhecimento fotográfico (Art. 226)", "Provas ilícitas por derivação"]
+              },
+              {
+                "title": "Prisão",
+                "color": "red",
+                "details": ["Audiência de custódia (Obrigatoriedade)", "Prisão preventiva (Fundamentação contemporânea)", "Uso de algemas"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "intelpol",
+      "name": "Inteligência Policial",
+      "icon": "BrainCircuit",
+      "topics": [
+        { 
+          "title": "Análise de Dados e Prevenção", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Inteligência",
+            "branches": [
+              {
+                "title": "Fundamentos",
+                "color": "blue",
+                "details": ["Ciclo de Inteligência", "Produção de conhecimento", "Inteligência vs Investigação"]
+              },
+              {
+                "title": "Tecnologia Aplicada",
+                "color": "green",
+                "details": ["Big Data na segurança pública", "Reconhecimento facial e OCR", "Monitoramento de rodovias"]
+              },
+              {
+                "title": "Prevenção de Crimes",
+                "color": "red",
+                "details": ["Mapeamento de manchas criminais", "Atuação preditiva", "Integração de bases de dados (SUSP)"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "legprf",
+      "name": "Legislação Específica PRF",
+      "icon": "ShieldCheck",
+      "topics": [
+        { 
+          "title": "Atualizações e Jurisprudência", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Legislação PRF",
+            "branches": [
+              {
+                "title": "Competências",
+                "color": "blue",
+                "details": ["Decreto 1.655/95 (Competências da PRF)", "Atuação fora das rodovias (excepcionalidades)", "Acordos de cooperação"]
+              },
+              {
+                "title": "Jurisprudência STF/STJ",
+                "color": "green",
+                "details": ["Limites da busca veicular", "Poder de polícia da PRF", "Validade de provas colhidas pela PRF"]
+              },
+              {
+                "title": "Carreira",
+                "color": "red",
+                "details": ["Lei 9.654/98 (Carreira PRF)", "Regime disciplinar", "Prerrogativas do cargo"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "idiomas",
+      "name": "Língua Estrangeira (Inglês/Espanhol)",
+      "icon": "Globe",
+      "topics": [
+        { 
+          "title": "Compreensão de Textos Policiais", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Língua Estrangeira",
+            "branches": [
+              {
+                "title": "Vocabulário Técnico",
+                "color": "blue",
+                "details": ["Termos policiais e jurídicos", "Documentos de veículos e imigração", "Tráfico e contrabando"]
+              },
+              {
+                "title": "Interpretação",
+                "color": "green",
+                "details": ["Foco em ideias principais", "Identificação de informações específicas", "Falsos cognatos comuns"]
+              },
+              {
+                "title": "Gramática Aplicada",
+                "color": "red",
+                "details": ["Tempos verbais em narrativas", "Pronomes e referências textuais", "Conjunções (linking words)"]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "rfb": [
+    {
+      "id": "cont",
+      "name": "Contabilidade",
+      "icon": "PieChart",
+      "topics": [
+        { 
+          "title": "Balanço Patrimonial", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Balanço Patrimonial",
+            "branches": [
+              {
+                "title": "Ativo (Bens e Direitos)",
+                "color": "blue",
+                "details": ["Circulante (Até o fim do exercício seguinte)", "Não Circulante (Realizável a Longo Prazo, Investimentos, Imobilizado, Intangível)", "Natureza Devedora"]
+              },
+              {
+                "title": "Passivo (Obrigações)",
+                "color": "green",
+                "details": ["Circulante (Curto Prazo)", "Não Circulante (Longo Prazo)", "Natureza Credora"]
+              },
+              {
+                "title": "Patrimônio Líquido",
+                "color": "red",
+                "details": ["Capital Social, Reservas de Lucro/Capital, Prejuízos Acumulados", "Equação: PL = Ativo - Passivo Exigível"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "DRE", 
+          "weight": 85,
+          "mindMap": {
+            "root": "DRE",
+            "branches": [
+              {
+                "title": "Receita Bruta a Líquida",
+                "color": "blue",
+                "details": ["Receita Bruta", "(-) Deduções (Devoluções, Abatimentos, Impostos s/ Vendas)", "(=) Receita Líquida"]
+              },
+              {
+                "title": "Lucro Bruto a Operacional",
+                "color": "green",
+                "details": ["(-) CMV / CPV / CSP", "(=) Lucro Bruto", "(-) Despesas Operacionais (Vendas, Adm, Financeiras)", "(=) LAIR"]
+              },
+              {
+                "title": "Pegadinhas FGV",
+                "color": "red",
+                "details": ["Frete sobre compras = Custo (Estoque)", "Frete sobre vendas = Despesa Operacional", "Descontos Incondicionais = Dedução da Receita Bruta"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Demonstração dos Fluxos de Caixa (DFC)", 
+          "weight": 85,
+          "mindMap": {
+            "root": "DFC",
+            "branches": [
+              {
+                "title": "Atividades Operacionais",
+                "color": "blue",
+                "details": ["Relacionadas à DRE e Capital de Giro", "Ex: Recebimento de clientes, pagamento de fornecedores, impostos", "Método Direto vs Indireto (Ajuste do Lucro Líquido)"]
+              },
+              {
+                "title": "Atividades de Investimento",
+                "color": "green",
+                "details": ["Relacionadas ao Ativo Não Circulante", "Ex: Compra/Venda de Imobilizado e Intangível", "Ex: Recebimento de dividendos de coligadas"]
+              },
+              {
+                "title": "Atividades de Financiamento",
+                "color": "red",
+                "details": ["Relacionadas ao Passivo Não Circulante e PL", "Ex: Emissão de ações, captação de empréstimos", "Ex: Pagamento de dividendos aos acionistas"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Contabilidade Avançada", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Cont. Avançada",
+            "branches": [
+              {
+                "title": "Pronunciamentos CPC",
+                "color": "blue",
+                "details": ["CPC 00 (Estrutura Conceitual)", "CPC 01 (Redução ao Valor Recuperável - Impairment)", "CPC 16 (Estoques)"]
+              },
+              {
+                "title": "Operações Societárias",
+                "color": "green",
+                "details": ["Incorporação, Fusão e Cisão", "Avaliação de Investimentos (MEP)", "Consolidação de Demonstrações"]
+              },
+              {
+                "title": "Tópicos Específicos",
+                "color": "red",
+                "details": ["Arrendamento Mercantil (CPC 06)", "Instrumentos Financeiros", "Ativo Intangível (CPC 04)"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aduana",
+      "name": "Legislação Aduaneira",
+      "icon": "Ship",
+      "topics": [
+        { 
+          "title": "Despacho Aduaneiro", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Despacho Aduaneiro",
+            "branches": [
+              {
+                "title": "Conceito",
+                "color": "blue",
+                "details": ["Procedimento fiscal de verificação", "Exatidão dos dados declarados", "Importação e Exportação"]
+              },
+              {
+                "title": "Canais de Parametrização",
+                "color": "green",
+                "details": ["Verde: Desembaraço automático", "Amarelo: Exame documental", "Vermelho: Documental + Físico", "Cinza: Documental + Físico + Indícios de Fraude"]
+              },
+              {
+                "title": "Desembaraço",
+                "color": "red",
+                "details": ["Ato final do despacho", "Autoriza a entrega da mercadoria", "Não impede revisão aduaneira posterior (5 anos)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Regimes Aduaneiros Especiais", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Regimes Especiais",
+            "branches": [
+              {
+                "title": "Drawback",
+                "color": "blue",
+                "details": ["Suspensão, isenção ou restituição de tributos", "Insumos importados para exportação", "Foco no fomento à exportação"]
+              },
+              {
+                "title": "Trânsito Aduaneiro",
+                "color": "green",
+                "details": ["Transporte sob controle aduaneiro", "De um ponto a outro do território aduaneiro", "Suspensão de tributos"]
+              },
+              {
+                "title": "Admissão Temporária",
+                "color": "red",
+                "details": ["Importação por prazo determinado", "Com ou sem pagamento proporcional de tributos", "Ex: Feiras, exposições, testes"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Imposto de Importação (II)", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Imposto de Importação",
+            "branches": [
+              {
+                "title": "Fato Gerador",
+                "color": "blue",
+                "details": ["Entrada de mercadoria estrangeira no território aduaneiro", "Considera-se ocorrido no registro da Declaração de Importação (DI)"]
+              },
+              {
+                "title": "Base de Cálculo",
+                "color": "green",
+                "details": ["Valor Aduaneiro (Regras do Acordo de Valoração Aduaneira - AVA/GATT)", "Inclui CIF: Custo da mercadoria + Seguro + Frete internacional"]
+              },
+              {
+                "title": "Exceções e Isenções",
+                "color": "red",
+                "details": ["Não incide sobre mercadoria devolvida por defeito", "Não incide sobre mercadoria destinada à exportação (Drawback suspensão)", "Bagagem de viajante possui isenções específicas (Cotas)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Remessa Conforme e Operações (Aposta)", 
+          "weight": 99,
+          "mindMap": {
+            "root": "Operações RFB",
+            "branches": [
+              {
+                "title": "Programa Remessa Conforme",
+                "color": "blue",
+                "details": ["Foco no E-commerce internacional (Shein, AliExpress, etc)", "Isenção de II para compras até US$ 50 (empresas certificadas)", "Cobrança antecipada de impostos (ICMS)"]
+              },
+              {
+                "title": "Contrabando vs Descaminho",
+                "color": "green",
+                "details": ["Contrabando: Mercadoria PROIBIDA (ex: Vapes, drogas)", "Descaminho: Mercadoria PERMITIDA, mas sem pagar imposto (ex: Eletrônicos)", "RFB atua na retenção e aplicação da pena de perdimento"]
+              },
+              {
+                "title": "Pena de Perdimento",
+                "color": "red",
+                "details": ["Dano ao Erário (Perda da mercadoria ou veículo)", "Aplica-se a mercadorias ocultas ou com falsa declaração", "Não cabe restituição se comprovada a fraude"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Atualizações em Comércio Exterior", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Comércio Exterior",
+            "branches": [
+              {
+                "title": "Facilitação do Comércio",
+                "color": "blue",
+                "details": ["Acordo de Facilitação de Comércio (AFC/OMC)", "Portal Único de Comércio Exterior", "Declaração Única de Importação (DUIMP)"]
+              },
+              {
+                "title": "OEA",
+                "color": "green",
+                "details": ["Operador Econômico Autorizado", "Benefícios aduaneiros", "Certificação e conformidade"]
+              },
+              {
+                "title": "Controle Aduaneiro Moderno",
+                "color": "red",
+                "details": ["Gestão de riscos aduaneiros", "Uso de escâneres e inteligência artificial", "Combate a fraudes complexas"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "auditoria",
+      "name": "Auditoria",
+      "icon": "Search",
+      "topics": [
+        { 
+          "title": "Planejamento de Auditoria", 
+          "weight": 80,
+          "mindMap": {
+            "root": "Planejamento",
+            "branches": [
+              {
+                "title": "Estratégia Global",
+                "color": "blue",
+                "details": ["Define o alcance, época e direção", "Guia o desenvolvimento do plano", "Mais amplo e geral"]
+              },
+              {
+                "title": "Plano de Auditoria",
+                "color": "green",
+                "details": ["Mais detalhado que a estratégia", "Natureza, época e extensão dos procedimentos", "Pode ser alterado durante a auditoria"]
+              },
+              {
+                "title": "Risco de Auditoria",
+                "color": "red",
+                "details": ["Risco Inerente x Risco de Controle (Riscos de Distorção Relevante)", "Risco de Detecção (Risco do Auditor)", "Risco de Auditoria = RDR x RD"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Evidências de Auditoria", 
+          "weight": 75,
+          "mindMap": {
+            "root": "Evidências",
+            "branches": [
+              {
+                "title": "Atributos",
+                "color": "blue",
+                "details": ["Adequação (Qualidade/Relevância/Confiabilidade)", "Suficiência (Quantidade)"]
+              },
+              {
+                "title": "Procedimentos",
+                "color": "green",
+                "details": ["Inspeção (Exame de registros/documentos/ativos)", "Observação (Acompanhar processo)", "Indagação (Busca de informações)", "Confirmação Externa (Circularização)"]
+              },
+              {
+                "title": "Confiabilidade (FGV)",
+                "color": "red",
+                "details": ["Externa > Interna", "Direta (Auditor) > Indireta", "Documental > Verbal", "Original > Cópia"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Relatório do Auditor Independente", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Relatório do Auditor",
+            "branches": [
+              {
+                "title": "Opinião Não Modificada",
+                "color": "blue",
+                "details": ["Demonstrações estão adequadas em todos os aspectos relevantes", "Sem ressalvas", "Antigo 'Parecer Limpo'"]
+              },
+              {
+                "title": "Opinião Modificada",
+                "color": "green",
+                "details": ["Com Ressalva: Distorção relevante, mas NÃO generalizada", "Adversa: Distorção relevante E generalizada (Demonstrações não representam a realidade)"]
+              },
+              {
+                "title": "Abstenção de Opinião",
+                "color": "red",
+                "details": ["Impossibilidade de obter evidência apropriada e suficiente", "Limitação de escopo relevante E generalizada", "O auditor não consegue opinar"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Auditoria de Sistemas e TI", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Auditoria de TI",
+            "branches": [
+              {
+                "title": "Sistemas Digitais RFB",
+                "color": "blue",
+                "details": ["SPED (Sistema Público de Escrituração Digital)", "Nota Fiscal Eletrônica (NF-e)", "e-Social e EFD"]
+              },
+              {
+                "title": "Controles em TI",
+                "color": "green",
+                "details": ["Controles Gerais de TI (CGTI)", "Controles de Aplicativos", "Trilhas de Auditoria (Audit Trails)"]
+              },
+              {
+                "title": "Técnicas Assistidas",
+                "color": "red",
+                "details": ["CAATs (Técnicas de Auditoria Assistidas por Computador)", "Extração e análise de dados fiscais", "Amostragem estatística em grandes volumes"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "comint",
+      "name": "Comércio Internacional",
+      "icon": "Globe",
+      "topics": [
+        { 
+          "title": "Incoterms 2020", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Incoterms",
+            "branches": [
+              {
+                "title": "Grupo E (Partida)",
+                "color": "blue",
+                "details": ["EXW (Ex Works): Mínima obrigação do vendedor", "Mercadoria à disposição no local do vendedor"]
+              },
+              {
+                "title": "Grupo F (Transporte Principal Não Pago)",
+                "color": "green",
+                "details": ["FCA (Free Carrier): Entrega ao transportador", "FAS (Free Alongside Ship): Ao lado do navio", "FOB (Free on Board): A bordo do navio (Risco transfere na amurada)"]
+              },
+              {
+                "title": "Grupos C e D",
+                "color": "red",
+                "details": ["C: Transporte principal pago (CIF, CIP, CFR, CPT)", "D: Chegada (DAP, DPU, DDP - Máxima obrigação do vendedor)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "OMC e Acordos", 
+          "weight": 85,
+          "mindMap": {
+            "root": "OMC",
+            "branches": [
+              {
+                "title": "Princípios",
+                "color": "blue",
+                "details": ["Nação Mais Favorecida (NMF): Vantagem a um se estende a todos", "Tratamento Nacional: Produto importado = Produto nacional", "Transparência"]
+              },
+              {
+                "title": "Exceções à NMF",
+                "color": "green",
+                "details": ["Zonas de Livre Comércio (Mercosul)", "Uniões Aduaneiras", "Sistema Geral de Preferências (SGP)"]
+              },
+              {
+                "title": "Defesa Comercial",
+                "color": "red",
+                "details": ["Antidumping: Contra preço abaixo do custo", "Medidas Compensatórias: Contra subsídios", "Salvaguardas: Surto de importações (Dano grave)"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "legtrib",
+      "name": "Legislação Tributária",
+      "icon": "Landmark",
+      "topics": [
+        { 
+          "title": "Imposto de Renda (IR)", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Imposto de Renda",
+            "branches": [
+              {
+                "title": "Princípios",
+                "color": "blue",
+                "details": ["Generalidade: Todas as rendas", "Universalidade: Todas as pessoas", "Progressividade: Maior renda, maior alíquota"]
+              },
+              {
+                "title": "IRPF",
+                "color": "green",
+                "details": ["Rendimentos Tributáveis (Salário, Aluguel)", "Rendimentos Isentos (Poupança, Indenizações)", "Tributação Exclusiva (13º, Loteria)"]
+              },
+              {
+                "title": "IRPJ",
+                "color": "red",
+                "details": ["Lucro Real (Regra geral, obrigatório para financeiras)", "Lucro Presumido (Receita bruta x percentual)", "Simples Nacional (Micro e Pequenas Empresas)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "IPI", 
+          "weight": 85,
+          "mindMap": {
+            "root": "IPI",
+            "branches": [
+              {
+                "title": "Características",
+                "color": "blue",
+                "details": ["Seletividade (Essencialidade do produto)", "Não-cumulatividade (Abate o pago na operação anterior)", "Exceção à Anterioridade Anual (Só respeita 90 dias)"]
+              },
+              {
+                "title": "Fato Gerador",
+                "color": "green",
+                "details": ["Desembaraço aduaneiro (Importação)", "Saída do estabelecimento industrial", "Arrematação em leilão"]
+              },
+              {
+                "title": "Equiparação a Indústria",
+                "color": "red",
+                "details": ["Importador", "Filial atacadista de indústria", "Estabelecimento comercial que modifica o produto"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "admgeral",
+      "name": "Administração Geral e Pública",
+      "icon": "Landmark",
+      "topics": [
+        { 
+          "title": "Evolução da Adm. Pública", 
+          "weight": 85,
+          "mindMap": {
+            "root": "Modelos de Adm.",
+            "branches": [
+              {
+                "title": "Patrimonialismo",
+                "color": "blue",
+                "details": ["Confusão entre bens públicos e privados", "Corrupção, nepotismo, clientelismo", "Ausência de carreiras de Estado"]
+              },
+              {
+                "title": "Burocracia",
+                "color": "green",
+                "details": ["Foco nos PROCESSOS (Controle a priori)", "Impessoalidade, formalismo, profissionalização", "Disfunções: Lentidão, excesso de papelada"]
+              },
+              {
+                "title": "Gerencialismo",
+                "color": "red",
+                "details": ["Foco nos RESULTADOS (Controle a posteriori)", "Eficiência, foco no cidadão-cliente, descentralização", "Surgiu com o PDRAE (1995)"]
+              }
+            ]
+          }
+        },
+        { 
+          "title": "Planejamento Estratégico", 
+          "weight": 90,
+          "mindMap": {
+            "root": "Planejamento",
+            "branches": [
+              {
+                "title": "Níveis",
+                "color": "blue",
+                "details": ["Estratégico: Longo prazo, alta cúpula, visão global", "Tático: Médio prazo, gerentes, foco em departamentos", "Operacional: Curto prazo, supervisores, tarefas específicas"]
+              },
+              {
+                "title": "Matriz SWOT",
+                "color": "green",
+                "details": ["Ambiente Interno: Forças (Strengths) e Fraquezas (Weaknesses)", "Ambiente Externo: Oportunidades (Opportunities) e Ameaças (Threats)"]
+              },
+              {
+                "title": "Balanced Scorecard (BSC)",
+                "color": "red",
+                "details": ["Traduz a estratégia em objetivos operacionais", "4 Perspectivas: Financeira, Clientes, Processos Internos, Aprendizado/Crescimento"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "dados",
+      "name": "Fluência em Dados",
+      "icon": "Database",
+      "topics": [
+        { 
+          "title": "Ciência de Dados e Analytics", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Ciência de Dados",
+            "branches": [
+              {
+                "title": "Conceitos Básicos",
+                "color": "blue",
+                "details": ["Big Data (Volume, Velocidade, Variedade)", "Data Warehouse vs Data Lake", "ETL (Extract, Transform, Load)"]
+              },
+              {
+                "title": "Análise de Dados",
+                "color": "green",
+                "details": ["Análise Descritiva, Preditiva e Prescritiva", "Mineração de Dados (Data Mining)", "Visualização de Dados (Dashboards)"]
+              },
+              {
+                "title": "Machine Learning",
+                "color": "red",
+                "details": ["Aprendizado Supervisionado (Classificação, Regressão)", "Aprendizado Não Supervisionado (Clustering)", "Redes Neurais e Deep Learning"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "prev",
+      "name": "Direito Previdenciário",
+      "icon": "HeartPulse",
+      "topics": [
+        { 
+          "title": "Custeio e Arrecadação", 
+          "weight": 95,
+          "mindMap": {
+            "root": "Custeio Previdenciário",
+            "branches": [
+              {
+                "title": "Seguridade Social",
+                "color": "blue",
+                "details": ["Saúde, Previdência e Assistência Social", "Princípio da Solidariedade", "Diversidade da Base de Financiamento"]
+              },
+              {
+                "title": "Contribuições",
+                "color": "green",
+                "details": ["Contribuição do Empregador (Folha, Faturamento, Lucro)", "Contribuição do Segurado (Alíquotas progressivas)", "Salário de Contribuição"]
+              },
+              {
+                "title": "Arrecadação RFB",
+                "color": "red",
+                "details": ["Competência da Receita Federal (Super-Receita)", "Obrigações Acessórias (e-Social, DCTFWeb)", "Decadência e Prescrição"]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
